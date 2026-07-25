@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+<p align="center">
+  <img src="https://share.gemini.google/iFcg8ExIQyCF" alt="Banner do Portfólio" width="100%">
+</p>
 <!--
 **becagarcia-dev/becagarcia-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
