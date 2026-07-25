@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bee8fcda-1e48-4774-a241-afc958d9a957" alt="Banner do Portfólio" width="100%">
+  <img src="https://github.com/user-attachments/assets/bee8fcda-1e48-4774-a241-afc958d9a957" alt="Banner do Portfólio" width="80%">
 </p>
 ## Hi there 👋
 
